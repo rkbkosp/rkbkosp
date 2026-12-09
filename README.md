@@ -1,6 +1,6 @@
 ### Hi, I'm Wei Huang (黄伟) 👋
 
-**AI Product Manager (AI Agent & Intelligent Application Platform)**
+**AI Product Manager (AI Agent & Intelligent Application Platform)**<br>
 Core Product Owner @ **VectorFuture AI (MiraclePlus / 奇绩创坛 F26)** · Full-Stack AI-Native Builder
 
 I design and ship production AI systems where **product architecture, evaluation flywheels, and honest UX boundaries** matter more than demo-ware:
@@ -12,9 +12,9 @@ I design and ship production AI systems where **product architecture, evaluation
 
 ### 🚀 Production Products & Core Work
 
-- **[MAM-Go](https://github.com/rkbkosp/MAM-Go-Showcase)** ([Live Web](https://mam.rkbkosp.cn) · [Microsoft Store](https://apps.microsoft.com/detail/9npdf72c86qf?hl=zh-CN) · [Product Walkthrough & Architecture](https://github.com/rkbkosp/MAM-Go-Showcase)) — *Independent Product Owner & Full-Stack Builder*
+- **[MAM-Go](https://github.com/rkbkosp/MAM-Go-Showcase)** ([Live Web](https://mam.rkbkosp.cn) · [Microsoft Store](https://apps.microsoft.com/detail/9npdf72c86qf?hl=zh-CN) · [Product Walkthrough & Architecture](https://github.com/rkbkosp/MAM-Go-Showcase)) — *Independent Product Owner & Full-Stack Builder*<br>
   Cross-version frame-accurate video review & visual AI collaboration SaaS (Web + notarized macOS & signed Windows desktop helper). Built with `TransNetV2 + SSCD` composite edit detection, honest degradation UX, and one-way guest privacy sandboxes.
-- **Enterprise Agent Delivery & Hybrid Decision Platform** @ *VectorFuture AI (MiraclePlus F26)*
+- **Enterprise Agent Delivery & Hybrid Decision Platform** @ *VectorFuture AI (MiraclePlus F26)*<br>
   0→1 product architecture for FDE workbench + typed TS SDK apps, schema-less progressive Ontology modeling across 75+ heterogeneous tables, System 1/2 cascade routing, and 386-action isomorphic Go CLI / Agent Skills. *(Proprietary)*
 
 ---
